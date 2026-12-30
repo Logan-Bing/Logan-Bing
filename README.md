@@ -1,35 +1,26 @@
-# 👋 Hey, I'm Logan
+# Hey, I'm Logan 👋
 
-I'm a passionate self-taught developer currently diving deep into the React ecosystem.  
-I recently completed the Le Wagon bootcamp, where I learned to build fullstack applications with Ruby on Rails.  
+I'm a student at **42**, interested in **low-level programming** and **game development**.
 
-Now I'm focusing on mastering **React**, strengthening my JavaScript skills, and building real-world projects step by step — including games, productivity tools, and dynamic interfaces.
+I like understanding how things work under the hood: memory, rendering, game loops, networking. Most of what I build is in C and C++.
 
-### 🔧 Tech I'm using:
-- React (with Vite)
-- JavaScript (ES6+)
-- HTML/CSS
-- Ruby on Rails (for backend)
-- Git & GitHub (daily)
+## 🎮 Games & graphics
 
+- **[pong](https://github.com/Logan-Bing/pong)**: Pong in C++20 with raylib, built around a fixed-timestep simulation and a game state system
+- **[cub3d](https://github.com/Logan-Bing/cubbbbbb3d)**: a raycasting engine in C, in the spirit of early first-person shooters
+- **[fractol](https://github.com/Logan-Bing/fractol_42)**: a Mandelbrot and Julia set renderer in C
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)] ![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)]
+## ⚙️ Low-level & systems
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Logan-Bing&theme=react&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Logan-Bing&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Logan-Bing&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- **[Build-Http-Protocol](https://github.com/Logan-Bing/Build-Http-Protocol)**: an HTTP server written from scratch in C on top of raw sockets
+- **[philo](https://github.com/Logan-Bing/philo)**: the dining philosophers problem, an exercise in concurrency
+- **[pipex](https://github.com/Logan-Bing/pipex_42)**: shell pipes reimplemented in C
+- **[push_swap](https://github.com/Logan-Bing/pushSwap_42)**: sorting a stack with a limited set of operations, in as few moves as possible
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## 🛠️ Tech
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Logan-Bing&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=Logan-Bing&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![raylib](https://img.shields.io/badge/raylib-000000?style=for-the-badge)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
